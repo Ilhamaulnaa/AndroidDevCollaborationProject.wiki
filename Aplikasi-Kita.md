@@ -30,7 +30,7 @@ Membuka aplikasi lalu Login. jika belum memiliki akun pergi ke Button Daftar
 
  **3. Depedensi**
 
-Untuk User dengan API 24 keatas
+Untuk User dengan Android API 24 keatas
 
  **4. FItur**
 
