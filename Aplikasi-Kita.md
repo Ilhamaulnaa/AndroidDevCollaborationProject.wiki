@@ -30,7 +30,7 @@ Membuka aplikasi lalu Login. jika belum memiliki akun pergi ke Button Daftar
 
  **3. Depedensi**
 
-Setelah User Membuat akun, Segera Login dan akan Masuk ke menu Home
+Untuk User dengan API 24 keatas
 
  **4. FItur**
 
